@@ -1,0 +1,14 @@
+{
+  "name": "dwbutler-orient",
+  "owner": {
+    "name": "David Butler",
+    "url": "https://github.com/dwbutler"
+  },
+  "plugins": [
+    {
+      "name": "orient-your-life-gently",
+      "source": "./",
+      "description": "A low-pressure orientation practice for deep thinkers in burnout."
+    }
+  ]
+}

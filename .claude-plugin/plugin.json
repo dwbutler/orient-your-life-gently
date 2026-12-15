@@ -1,0 +1,14 @@
+{
+  "name": "orient-your-life-gently",
+  "displayName": "Orient Your Life (Gently)",
+  "description": "A low-pressure orientation practice for deep thinkers in burnout: seven short sessions and a light daily rhythm that help you see where you are and make one honest move.",
+  "version": "1.0.0",
+  "author": {
+    "name": "David Butler",
+    "url": "https://github.com/dwbutler"
+  },
+  "homepage": "https://github.com/dwbutler/orient-your-life-gently",
+  "repository": "https://github.com/dwbutler/orient-your-life-gently",
+  "license": "MIT",
+  "keywords": ["burnout", "autism", "adhd", "neurodivergent", "orientation", "clarity", "wellbeing"]
+}

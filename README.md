@@ -1,42 +1,47 @@
-# Orient Your Life (Gently) 🧭
+# Orient Your Life (Gently)
 
-An AI agent skill for deep thinkers in burnout. It helps you find where you actually are and make one honest move, without pressure, hustle or optimization.
+I wrote this skill for a particular kind of tired. You already understand yourself pretty well. You know your patterns, maybe you've read the books, and you're still burned out or frozen. More motivation won't fix that. What helps is seeing where you actually are and making one honest move.
 
-It is written for people who already understand themselves intellectually but are exhausted, burned out or frozen. It doesn't motivate or coach. It treats burnout as a protective state, not a failure, and it treats stuck patterns as protective before treating them as problems.
+The skill is a set of instructions for an AI agent: Claude, or any model that can follow a long prompt. The agent stays calm, asks a few questions at a time, and doesn't push. It treats burnout as your system protecting you rather than as a failure, and it assumes you're already trying hard enough.
 
-## What it does
+## What's in it
 
-Seven short sessions, done in any order, at any pace:
+Seven short sessions. Go in order or skip around, and stop whenever you want.
 
-1. **Current State Snapshot**: where you actually are, without judgment
-2. **Energy & Capacity Mapping**: what drains you, what restores you, what's neutral
-3. **False Pressure Identification**: expectations you're carrying that aren't yours, and what a stuck pattern might be protecting
-4. **Identity Without Performance**: who you are when nothing is required of you
-5. **The Smallest Honest Move**: one kind action, doable on a bad day
-6. **Stability Before Change**: what needs to stay still so you feel safe
-7. **Orientation Statement**: a compass, not a goal, plus one ordinary-Tuesday picture of it lived
+1. Current state snapshot. Where you are right now, without judgment.
+2. Energy and capacity. What drains you, what gives back even a little, and what's neutral.
+3. False pressure. Expectations you're carrying that aren't really yours, and what a stuck pattern might be protecting you from.
+4. Identity without performance. Who you are when nothing is required of you.
+5. The smallest honest move. One kind thing you could do on a bad day.
+6. Stability before change. What needs to stay put so you feel safe.
+7. Orientation statement. A direction for the next few weeks instead of a goal, plus a picture of an ordinary Tuesday lived that way.
 
-After the seven sessions it writes an Orientation Report: a mirror, not a roadmap.
+After all seven, the agent writes an Orientation Report that pulls the sessions together. It's meant to be reread, not executed.
 
-A light regular practice keeps the compass in view: a 2-minute morning alignment, two or three 30-second daytime pauses, and a 10-minute weekly check (sense, compare, adjust).
+Orientation fades if you never look at it again, so there's a small regular practice too: two minutes in the morning, a couple of 30-second check-ins during the day, and ten minutes once a week. Missing a day costs nothing. You pick it up the next morning.
 
 ## Install
 
-**Claude Code:** copy the `orient-your-life-gently` folder into `~/.claude/skills/`, then run `/orient-your-life-gently` (or `/orient-your-life-gently start`). It is set to run only when you call it, never on its own.
+In Claude Code, add this repository as a plugin marketplace and install the plugin:
 
-**Claude.ai and the Claude apps:** zip the folder and upload it under Settings → Capabilities → Skills.
+```
+/plugin marketplace add dwbutler/orient-your-life-gently
+/plugin install orient-your-life-gently@dwbutler-orient
+```
 
-**Other agents:** `SKILL.md` is plain Markdown. Give it to any capable model as instructions and say which session you want.
+Or copy the `skills/orient-your-life-gently` folder into `~/.claude/skills/`.
 
-You can jump straight to a session with its number (`/orient-your-life-gently 3`), or to the practice with `morning`, `pause`, `weekly` or `refresh`. During any session you can say "slow down", "ground me" or "pause".
+For other agents that read skill folders, `npx skills add dwbutler/orient-your-life-gently` installs it. You can also paste `skills/orient-your-life-gently/SKILL.md` into any capable model as instructions and tell it which session you want.
 
-## A note on care
+The skill only runs when you call it. In Claude Code that's `/orient-your-life-gently` (installed as a plugin, it shows up as `/orient-your-life-gently:orient-your-life-gently`). Add a number to jump to a session, or `morning`, `pause`, `weekly` or `refresh` for the regular practice. Mid-session you can say "slow down", "ground me" or "pause".
 
-This is a reflection tool, not therapy or medical care. If you are in crisis or thinking about harming yourself, please reach out to a person now. In the US, call or text 988 (the Suicide and Crisis Lifeline). Elsewhere, findahelpline.com lists local lines.
+## If you're in crisis
 
-## Credits
+This is a reflection tool. It isn't therapy or medical care. If you're in crisis or thinking about hurting yourself, please talk to a person now. In the US, call or text 988. Outside the US, findahelpline.com lists local lines.
 
-Written by David Butler. The structure is loosely adapted from Dan Koe's "How to fix your entire life in 1 day" (January 12, 2026), deliberately softened for burnout: no anti-vision, no game frame, no deadline. See the adaptation note at the end of `SKILL.md`.
+## Where it came from
+
+I'm David Butler. I built this for myself and have come back to it several times over the past year. The structure started from Dan Koe's "How to fix your entire life in 1 day" (January 12, 2026). I kept what helped when I was worn out and dropped what didn't: the anti-vision, the game framing and the one-day deadline. The note at the end of `SKILL.md` has the details.
 
 ## License
 
