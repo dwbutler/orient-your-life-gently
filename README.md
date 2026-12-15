@@ -1,4 +1,4 @@
-# Orient Your Life (Gently)
+# Orient Your Life (Gently) 🧭
 
 I wrote this skill for a particular kind of tired. You already understand yourself pretty well. You know your patterns, maybe you've read the books, and you're still burned out or frozen. More motivation won't fix that. What helps is seeing where you actually are and making one honest move.
 

@@ -4,6 +4,9 @@
     "name": "David Butler",
     "url": "https://github.com/dwbutler"
   },
+  "metadata": {
+    "description": "David Butler's Orient Your Life (Gently) plugin."
+  },
   "plugins": [
     {
       "name": "orient-your-life-gently",
