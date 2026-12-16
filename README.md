@@ -39,6 +39,10 @@ The skill only runs when you call it. In Claude Code that's `/orient-your-life-g
 
 This is a reflection tool. It isn't therapy or medical care. If you're in crisis or thinking about hurting yourself, please talk to a person now. In the US, call or text 988. Outside the US, findahelpline.com lists local lines.
 
+## Privacy
+
+The skill doesn't send anything anywhere on its own. What you share stays between you and the AI you run it in. If your agent can save files, it keeps short session notes in `memory/orient-sessions.md` and saves the final report wherever you tell it, both on your own computer. Delete them whenever you like.
+
 ## Where it came from
 
 I'm David Butler. I built this for myself and have come back to it several times over the past year. The structure started from Dan Koe's "How to fix your entire life in 1 day" (January 12, 2026). I kept what helped when I was worn out and dropped what didn't: the anti-vision, the game framing and the one-day deadline. The note at the end of `SKILL.md` has the details.
