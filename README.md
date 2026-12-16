@@ -43,6 +43,8 @@ This is a reflection tool. It isn't therapy or medical care. If you're in crisis
 
 I'm David Butler. I built this for myself and have come back to it several times over the past year. The structure started from Dan Koe's "How to fix your entire life in 1 day" (January 12, 2026). I kept what helped when I was worn out and dropped what didn't: the anti-vision, the game framing and the one-day deadline. The note at the end of `SKILL.md` has the details.
 
+The compass icon was made with ChatGPT's image generator.
+
 ## License
 
 MIT. See `LICENSE`.
